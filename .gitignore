@@ -1,0 +1,29 @@
+# External read-only references (non-commercial datasets / reference repos)
+reference/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+**/.dart_tool/
+**/*.g.dart
+**/*.freezed.dart
+
+# Rust
+target/
+**/target/
+Cargo.lock
+
+# Windows / macOS / IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
